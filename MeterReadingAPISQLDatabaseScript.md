@@ -1,16 +1,19 @@
 //Database,table and value creation
 
 //Database Creation
+
 CREATE DATABASE meter_readings
 ;
 
 //Meter Readings Table
+
 CREATE TABLE meter_readings( 
 accountID INT(4) NOT NULL,  
 meterReadingDateTime TIMESTAMP, 
 meterValue CHAR(5), id CHAR(36));
 
 //Accounts Table with seed data
+
 CREATE TABLE accounts(
 accountID INT(4) NOT NULL UNIQUE,
 firstname VARCHAR(20) NOT NULL,
