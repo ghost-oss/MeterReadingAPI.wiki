@@ -1,5 +1,3 @@
-//Database,table and value creation
-
 //Database Creation
 
 CREATE DATABASE meter_readings
