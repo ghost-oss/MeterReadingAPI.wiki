@@ -8,7 +8,8 @@ CREATE DATABASE meter_readings
 CREATE TABLE meter_readings( 
 accountID INT(4) NOT NULL,  
 meterReadingDateTime TIMESTAMP, 
-meterValue CHAR(5), id CHAR(36));
+meterValue CHAR(5), id CHAR(36)
+FOREIGN KEY (accountID) REFERENCES accounts(accountID));
 
 //Accounts Table with seed data
 
